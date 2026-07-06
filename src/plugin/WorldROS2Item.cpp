@@ -1,8 +1,8 @@
 /**
-   \note Alghough multiple instances of WorldROSItem can be created,
+   \note Alghough multiple instances of WorldROS2Item can be created,
    only one /clock topic can exist in a system. The current implementation
    does not consider this limitation and the clock value may be inconsistent
-   when multiple WorldROSItem publish it simultaneously. The implementation
+   when multiple WorldROS2Item publish it simultaneously. The implementation
    should be improved to avoid this problem.
 */
 

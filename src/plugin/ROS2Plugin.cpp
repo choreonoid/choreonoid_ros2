@@ -2,7 +2,6 @@
 #include "BodyROS2Item.h"
 #include "WorldROS2Item.h"
 #include "ROS2ControlItem.h"
-#include "deprecated/BodyPublisherItem.h"
 #include <cnoid/MessageView>
 
 

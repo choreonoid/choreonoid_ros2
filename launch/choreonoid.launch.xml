@@ -1,5 +1,5 @@
 <launch>
   <arg name="choreonoid_arg" default=""/>
-  <node name="choreonoid" pkg="choreonoid_ros" exec="choreonoid"
+  <node name="choreonoid" pkg="choreonoid_ros2" exec="choreonoid"
         args="$(var choreonoid_arg)" output="screen"/>
 </launch>

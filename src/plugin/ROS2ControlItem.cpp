@@ -95,7 +95,7 @@ void ROS2ControlItem::onTargetBodyItemChanged(BodyItem* bodyItem)
         
     if (!rclcpp::ok()) {
         mout->putErrorln(
-            formatR(_("{0} cannot be configured because Choreonoid is not executed with choreonoid_ros."),
+            formatR(_("{0} cannot be configured because Choreonoid is not executed with choreonoid_ros2."),
                     displayName()));
         return;
     }

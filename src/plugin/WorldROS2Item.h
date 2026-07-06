@@ -28,7 +28,7 @@ private:
     Impl* impl;
 };
 
-typedef ref_ptr<WorldROS2Item> WorldROSItemPtr;
+typedef ref_ptr<WorldROS2Item> WorldROS2ItemPtr;
 
 }  // namespace cnoid
 

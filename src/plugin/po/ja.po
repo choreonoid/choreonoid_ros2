@@ -17,29 +17,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: WorldROSItem.cpp:60
-msgid "WorldROSItem"
-msgstr "ワールドROSアイテム"
-
-#: WorldROSItem.cpp:239
-msgid "Max clock publishing rate"
-msgstr "最大クロックパブリッシュレート"
-
-#: BodyPublisherItem.cpp:81
-msgid "BodyPublisherItem"
-msgstr "ボディパブリッシャーアイテム"
-
-#: BodyPublisherItem.cpp:211
-msgid "Max publish rate"
-msgstr "最大パブリッシュレート"
-
-#: BodyROSItem.cpp:17
-msgid "BodyROSItem"
-msgstr "ボディROSアイテム"
-
 #: WorldROS2Item.cpp:60
 msgid "WorldROS2Item"
 msgstr "ワールドROS2アイテム"
+
+#: WorldROS2Item.cpp:211
+msgid "Max clock publishing rate"
+msgstr "最大クロックパブリッシュレート"
 
 #: BodyROS2Item.cpp:50
 msgid "BodyROS2Item"

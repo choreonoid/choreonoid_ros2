@@ -40,10 +40,10 @@ int main(int argc, char** argv)
     } else {
         try {
             pluginManager->addPluginDirectoryAsPrefix(
-                ament_index_cpp::get_package_prefix("choreonoid_ros"));
+                ament_index_cpp::get_package_prefix("choreonoid_ros2"));
         }
         catch(const ament_index_cpp::PackageNotFoundError& ex){
-            std::cerr << "Error: The choreonoid_ros package is not found." << std::endl;
+            std::cerr << "Error: The choreonoid_ros2 package is not found." << std::endl;
             return 1;
         }
     }
