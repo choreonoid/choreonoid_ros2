@@ -21,6 +21,12 @@ set(headers
 choreonoid_make_gettext_mo_files(${target} mofiles)
 choreonoid_add_plugin(${target} ${sources} ${mofiles} HEADERS ${headers})
 
-ament_target_dependencies(${target} PUBLIC
-  rclcpp std_msgs std_srvs sensor_msgs image_transport hardware_interface controller_manager)
-target_link_libraries(${target} PUBLIC Choreonoid::CnoidBodyPlugin)
+target_link_libraries(${target} PUBLIC
+  rclcpp::rclcpp
+  std_msgs::std_msgs
+  std_srvs::std_srvs
+  sensor_msgs::sensor_msgs
+  image_transport::image_transport
+  hardware_interface::hardware_interface
+  controller_manager::controller_manager
+  Choreonoid::CnoidBodyPlugin)
