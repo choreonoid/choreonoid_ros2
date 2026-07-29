@@ -20,7 +20,7 @@ class ResourceManagerEx : public hardware_interface::ResourceManager
 {
 public:
     ResourceManagerEx(ROS2ControlItem* item);
-    virtual bool load_and_initialize_components(const std::string& urdf, unsigned int update_rate) override;
+    virtual bool load_and_initialize_components(const hardware_interface::ResourceManagerParams& params) override;
 private:
     ROS2ControlItem* item;
 };
@@ -386,8 +386,9 @@ ResourceManagerEx::ResourceManagerEx(ROS2ControlItem* item)
 }
 
 
-bool ResourceManagerEx::load_and_initialize_components(const std::string& urdf, unsigned int /* update_rate */)
+bool ResourceManagerEx::load_and_initialize_components(const hardware_interface::ResourceManagerParams& params)
 {
+    const auto& urdf = params.robot_description;
     components_are_loaded_and_initialized_ = false;
     auto hardwareInfos = hardware_interface::parse_control_resources_from_urdf(urdf);
     for(auto& info : hardwareInfos){
